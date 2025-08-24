@@ -30,7 +30,6 @@ include device/google/zumapro/BoardConfig-common.mk
 -include vendor/google_devices/zumapro/prebuilts/BoardConfigVendor.mk
 include device/google/gs-common/check_current_prebuilt/check_current_prebuilt.mk
 -include vendor/google_devices/tokay/proprietary/BoardConfigVendor.mk
-include device/google/caimito-sepolicy/tokay-sepolicy.mk
 include device/google/caimito/wifi/BoardConfig-wifi.mk
 
 ifneq (,$(filter userdebug eng, $(TARGET_BUILD_VARIANT)))
